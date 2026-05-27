@@ -1,0 +1,5 @@
+# REPLACE BEFORE PUSH: substitute @<cto-github-handle> with the real GitHub handle.
+# Without this substitution, GitHub treats CODEOWNERS as having no owner and
+# the "CTO review required on every PR" guarantee silently fails.
+# This is a HARD-FAIL step in the push runbook.
+*       @<cto-github-handle>

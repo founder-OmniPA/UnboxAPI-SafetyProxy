@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.venv/
+venv/
+*.egg
+*.whl
+*.sbom.*
+*.tar.gz
+*.intoto.jsonl
+node_modules/

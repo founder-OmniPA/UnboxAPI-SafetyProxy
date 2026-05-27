@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "unboxapi-safety-proxy"
+version = "0.1.0"
+description = "Interface skeleton for the UnboxAPI safety-proxy / context-injection layer. NOT PRODUCTION SAFETY — see README."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.urls]
+Homepage = "https://unboxapi.pro"
+Repository = "https://github.com/founder-OmniPA/UnboxAPI-SafetyProxy"
+"Bug Tracker" = "https://github.com/founder-OmniPA/UnboxAPI-SafetyProxy/issues"
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+
+[tool.setuptools.packages.find]
+include = ["unboxapi_safety_proxy*"]
